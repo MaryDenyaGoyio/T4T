@@ -6,18 +6,18 @@
 
 **Question × Conclusion type**: 무엇을 바꿔 보며 묻고(행), 어떤 종류의 결론을 냈나(열).
 
-숫자 = PRE·PRR 표본 155편 중 그 칸의 편수(2.2절). 이름 = 우리 ref 중 그 칸에 드는 논문.
+숫자: PRE·PRR 표본 155편
 
-| Question | 표본 | Phase transition·universality | Phase diagram | Effect of structure | Scaling law | Order·pattern | Mechanism effect |
+| Question | 합계 | Phase transition·universality | Phase diagram | Effect of structure | Scaling law | Order·pattern | Mechanism effect |
 |---|---|---|---|---|---|---|---|
-| **Q1** Mechanism | 29 | **1** | **0** | **2** | **0** | **4** | **22** · Martinez-Vaquero 2015 |
-| **Q2** Structure | 31 | **0** | **3** | **20** · Fowler 2010, Simko 2013, Gianetto 2015 | **1** | **5** | **2** |
-| **Q3** Strategy set | 22 | **0** | **4** · Szolnoki 2009 | **0** | **1** · Nowak 2004 | **9** · Imhof 2005, Toupo 2015 | **7** · Yi 2016, Nowak & Sigmund 1992, Wu & Axelrod 1995, Fudenberg 2012, Zagorsky 2013 |
-| **Q4** Heterogeneity | 19 | **1** | **0** | **1** | **0** · Kim 2002 | **3** | **13** |
-| **Q5** Coupled dynamics | 12 | **2** | **0** | **2** | **0** | **2** | **5** |
-| **Q6** Time | 8 | **0** | **0** | **0** | **0** | **4** | **4** · Szolnoki 2013 |
-| **Q7** Fixed agents | 6 | **1** · Szabó 2000 | **0** | **1** | **1** · Nakajima 2014, Xie 2011 | **2** · He 2024, Cardillo 2020, Centola 2018 | **1** · Masuda 2012 |
-| **Q8** Transition itself | 4 | **3** | **0** | **0** | **0** | **1** · Yang 2015 | **0** |
+| **Q1** Mechanism | 29 | 1 | 0 | 2 | 0 | 4 | 22 |
+| **Q2** Structure | 31 | 0 | 3 | 20 | 1 | 5 | 2 |
+| **Q3** Strategy set | 22 | 0 | 4 | 0 | 1 | 9 | 7 |
+| **Q4** Heterogeneity | 19 | 1 | 0 | 1 | 0 | 3 | 13 |
+| **Q5** Coupled dynamics | 12 | 2 | 0 | 2 | 0 | 2 | 5 |
+| **Q6** Time | 8 | 0 | 0 | 0 | 0 | 4 | 4 |
+| **Q7** Fixed agents | 6 | 1 | 0 | 1 | 1 | 2 | 1 |
+| **Q8** Transition itself | 4 | 3 | 0 | 0 | 0 | 1 | 0 |
 | *이론* 유한·잘 섞인 집단의 확률 이론 | 17 | 0 | 1 | 0 | 10 | 3 | 1 |
 | *이론* 방법 | 7 | 0 | 1 | 0 | 0 | 1 | 0 |
 
