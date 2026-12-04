@@ -4,6 +4,16 @@
 
 ## 1. 한눈에
 
+**Question axis × Conclusion type**: 무엇을 묻고(행), 어떤 종류의 결론을 냈나(열). 빈 칸이 주제 후보다.
+
+| | Phase transition·universality | Phase diagram | Effect of structure | Scaling law | Order·pattern | Mechanism effect | 실험 | Method·concept |
+|---|---|---|---|---|---|---|---|---|
+| **Q1** Critical mass | S1.2 Szabó 2000 → |  |  | Q1.4 Nakajima 2014, Q1.5 Xie 2011 | Q1.1 He 2024, Q1.2 Cardillo 2020, Q1.7 Yang 2015 | Q1.3 Masuda 2012 | Q1.6 Centola 2018 |  |
+| **Q2** Time scale |  |  |  | Q2.1 Kim 2002 |  | Q2.2 Szolnoki 2013, S2.4 Zagorsky 2013 → |  |  |
+| **Q3** Individual influence |  |  |  | Q2.1 Kim 2002 → |  |  | Q3.1 Fowler 2010 | Q3.2 Simko 2013 |
+
+→ 는 다른 폴더에 있는 논문(번호로 가리킴). 결론 종류의 정의는 2절.
+
 **Question axis (Q)**: 무엇을 묻나
 
 | 폴더 | 내용 | 선행연구 밀도 |
@@ -29,158 +39,11 @@
 
 - 한 논문이 두 곳에 걸치면 한 곳에 두고, 다른 곳에는 (번호)로 가리킨다.
 
-## 2. Question axis
+## 2. Conclusion types
 
-### Q1. Critical mass
+논문이 어떤 종류의 physical result를 내는지로 본 축이다. Q·S가 "무엇을 묻고 넣나"(입력)라면, 이건 "무엇을 내놓나"(출력)라서 Q와 교차해 본다.
 
-고정된 협력자가 몇 %면 사회가 바뀌나. 가장 붐비는 곳이라 차별점이 반드시 필요하다.
-
-| # | 논문 | 핵심 | PDF |
-|---|---|---|---|
-| Q1.1 ✅ | **He 2024**<br>He, Shen, Shi, Tanimoto, *Phys. Rev. Research* **6**, 013062 (2024) | 반복 PD + committed minority. 무조건 협력자 소수가 약한 모방에서 전체 협력 유도; 구조 집단에서 committed 조건부 협력자가 너무 많으면 오히려 방해. **critical mass를 반복 PD에서 다룸** | 있음 |
-| Q1.2 ✅ | **Cardillo 2020**<br>Cardillo & Masuda, *Phys. Rev. Research* **2**, 023305 (2020) | Stag hunt엔 tipping point, **잘 섞인 PD·hawk-dove엔 (Fermi rule, 선택을 약하게 해도) critical mass 없음**; PD도 BA network에선 zealot ≳25%에서 협력 증가. | 있음 |
-| Q1.3 ✅ | **Masuda 2012**<br>Masuda, *Sci. Rep.* **2**, 646 (2012) | 소수의 (불완전) zealous cooperator로 집단 협력. 원조 격 | 있음 |
-| Q1.4 ✅ | **Nakajima 2014**<br>Nakajima & Masuda, *J. Math. Biol.* (2014) | Q1.3의 유한 집단판 | 있음 |
-| Q1.5 ✅ | **Xie 2011**<br>Xie, Sreenivasan, Korniss et al., *Phys. Rev. E* **84**, 011130 (2011) | 의견 동역학, committed ≈10% 넘으면 합의 시간 급감. PRE의 "10%" 고전, Intro 동기 | 있음 |
-| Q1.6 ✅ | **Centola 2018**<br>Centola, Becker, Brackbill, Baronchelli, *Science* **360**, 1116 (2018) | 실험: 약 25%에서 tipping point. Intro·Discussion | 있음 |
-| Q1.7 ⚠️ | **Yang 2015**<br>Yang, Rong, Wang, "Cooperation percolation in spatial PD game", arXiv:1503.00143 | 초기 협력 비율 임계값 넘으면 spanning cluster → 협력 덩어리 형성을 percolation으로 본 예 | 있음 |
-| (S1.2) | **Szabó 2000** → S1 | 격자에서 확률 $p$로 협력을 강제 → DP 전이 | |
-
-### Q2. Time scale
-
-협력의 붕괴·회복과 보상까지 걸리는 시간. 같은 질문을 직접 한 논문은 못 찾았다.
-
-| # | 논문 | 핵심 | PDF |
-|---|---|---|---|
-| Q2.1 ✅ | **Kim 2002**<br>Kim, Trusina, Holme, Minnhagen, Chung, Choi, *Phys. Rev. E* **66**, 021907 (2002) | small-world PD + 영향력 큰 노드. **협력 붕괴는 갑자기, 회복은 오래**. 회복 시간이 장거리 연결 수에 비단조. | 있음 |
-| Q2.2 ⚠️ | **Szolnoki 2013**<br>Szolnoki & Perc, "Decelerated invasion and waning moon patterns in PGG with delayed distribution", arXiv:1305.1288 | 보상이 늦게 오면 중간 지연에서 협력 증가, 긴 지연은 역효과 | 있음 |
-| (S2.4) | **Zagorsky 2013** → S2 | 용서는 단기 손해 → 장기 이득 | |
-
-### Q3. Individual influence
-
-한 사람(한 자리)의 행동이 집단 전체의 협력에 얼마나 퍼지나.
-
-| # | 논문 | 핵심 | PDF |
-|---|---|---|---|
-| Q3.1 ✅ | **Fowler 2010**<br>Fowler & Christakis, *PNAS* **107**, 5334 (2010) "Cooperative behavior cascades in human social networks", doi:10.1073/pnas.0913149107 | 실험: 협력이 **3단계 거리까지** 전파. 비협력도 똑같이 전파 | 없음 (PNAS 차단) |
-| Q3.2 ✅ | **Simko 2013**<br>Simko & Csermely, *PLoS ONE* **8**, e67159 (2013) | 한 노드의 배신이 전체 협력을 깨는 능력 = game centrality. | 있음 |
-| (Q2.1) | **Kim 2002** → Q2 | 영향력 있는 한 노드가 전체 협력을 흔든다 | |
-
-## 3. Strategy axis
-
-### S1. Three strategies: TFT · ALLD · ALLC
-
-반복 게임의 세 전략(조건부 협력, 무조건 배신, 무조건 협력)을 함께 다룬 연구.
-
-| # | 논문 | 핵심 | PDF |
-|---|---|---|---|
-| S1.1 ✅ | **Szolnoki 2009**<br>Szolnoki, Perc, Szabó, *Phys. Rev. E* **80**, 056104 (2009) | 격자·random regular graph b–c phase diagram: coexistence·absorbing·oscillation. 감시 비용 있으면 협력자 한 명이 TFT 집단 침투 | 있음 |
-| S1.2 ✅ | **Szabó 2000**<br>Szabó, Antal, Szabó, Droz, *Phys. Rev. E* **62**, 1095 (2000) | C·D·TFT를 d=1,2,3 격자에. **확률 p로 무조건 협력시키는 external constraint** → 전략 소멸 phase transition, **directed percolation universality class**. "협력을 강제해도 늘 좋아지진 않는다" | 있음 |
-| S1.3 ✅ | **Imhof 2005**<br>Imhof, Fudenberg, Nowak, *PNAS* **102**, 10797 (2005), doi:10.1073/pnas.0502589102 | ALLD→TFT→ALLC→ALLD cycle. **ALLC가 TFT 사이에 neutral drift로 퍼지면 ALLD가 들어온다** | 없음 (PNAS가 자동 다운로드 차단) |
-| S1.4 ✅ | **Nowak 2004**<br>Nowak, Sasaki, Taylor, Fudenberg, *Nature* **428**, 646 (2004) | 유한 집단에서 TFT가 ALLD를 이길 조건, 1/3 rule | 없음 (Nature 유료) |
-| S1.5 ⚠️ | **Toupo 2015**<br>Toupo, Rand 외, "Limit cycles sparked by mutation in the repeated PD", arXiv:1501.05715 | S1.3의 cycle이 mutation 모형과 무관하게 유지 | 있음 |
-| S1.6 ⚠️ | **Yi 2016**<br>Yi, Baek, Choi, "Combination with anti-tit-for-tat remedies problems of tit-for-tat", arXiv:1610.07406 (J. Theor. Biol. 투고판) | TFT 집단이 ALLC로 표류하는 문제와 교정 전략. | 있음 |
-
-> **S1.2**: C·D·TFT 격자에서 확률 $p$로 무조건 협력을 강제한다(고정된 ALLC 비율과 같은 장치). 고정된 협력자가 만드는 전이를 DP universality class로 말한 선례.
->
-> **S1.3·S1.6 주의**: 늘 협력하는 ALLC는 오히려 배신자를 부른다. "ALLC가 협력을 돕는다"는 쪽의 주제를 잡으면 정면으로 부딪치는 결과.
-
-### S2. Forgiveness
-
-상대의 배신을 일부 넘겨 주는 전략(GTFT, 사과·용서 등) 자체를 다룬 연구.
-
-| # | 논문 | 핵심 | PDF |
-|---|---|---|---|
-| S2.1 ✅ | **Nowak & Sigmund 1992**<br>Nowak & Sigmund, *Nature* **355**, 250 (1992) "Tit for tat in heterogeneous populations" | TFT는 Generous TFT로 가는 축 | 없음 (Nature 유료) |
-| S2.2 ✅ | **Wu & Axelrod 1995**<br>Wu & Axelrod, *J. Conflict Resolut.* **39**, 183 (1995) | 잡음 속 IPD: generous·contrite TFT, Pavlov | 없음 (유료) |
-| S2.3 ✅ | **Fudenberg 2012**<br>Fudenberg, Rand, Dreber, *Am. Econ. Rev.* **102**, 720 (2012) "Slow to anger and fast to forgive" | 인간 실험: 성공 전략은 첫 배신에 관대하고 용서함 | 없음 (Harvard DASH 차단) |
-| S2.4 ✅ | **Zagorsky 2013**<br>Zagorsky, Reiter, Chatterjee, Nowak, *PLoS ONE* (2013) "Forgiver triumphs in alternating PD" | 용서는 단기 손해·장기 이득 → **용서의 시간 척도에 가장 가까운 결과** | 있음 |
-| S2.5 ✅ | **Martinez-Vaquero 2015**<br>Martinez-Vaquero, Han, Pereira, Lenaerts, *Sci. Rep.* **5**, 10639 (2015) | 사과 비용·진정성 임계값 | 있음 |
-| S2.6 ✅ | **Hilbe 2018**<br>Hilbe, Chatterjee, Nowak, *Nat. Hum. Behav.* **2**, 469 (2018) | 리뷰: partner 전략만 협력 진화 허용 | 있음 |
-| S2.7 ✅ | **Gianetto 2015**<br>Gianetto & Heydari, *Sci. Rep.* **5**, 9340 (2015) "Network modularity is essential for evolution of cooperation under uncertainty" | 네트워크에서 trust·reciprocity·forgiveness; 잡음 속에서 용서가 먼저 출현 | 있음 |
-
-## 4. Background
-
-### 4.1 Classics
-
-| # | 논문 | 핵심 | PDF |
-|---|---|---|---|
-| 1.1 ✅ | **Axelrod & Hamilton 1981**<br>Axelrod & Hamilton, *Science* **211**, 1390 (1981) |  | 있음 |
-| 1.2 ✅ | **Nowak & May 1992**<br>Nowak & May, *Nature* **359**, 826 (1992) "Evolutionary games and spatial chaos" |  | 없음 (Nature 유료) |
-| 1.3 ✅ | **Santos & Pacheco 2005**<br>Santos & Pacheco, *Phys. Rev. Lett.* **95**, 098104 (2005) | scale-free network가 협력 촉진 | 없음 |
-| 1.4 ✅ | **Santos 2006**<br>Santos, Pacheco, Lenaerts, *PNAS* **103**, 3490 (2006) "Evolutionary dynamics of social dilemmas in structured heterogeneous populations" |  | 있음 |
-| 1.5 ✅ | **Ohtsuki 2006**<br>Ohtsuki, Hauert, Lieberman, Nowak, *Nature* **441**, 502 (2006) | b/c > k | 있음 |
-| 1.6 ✅ | **Nowak 2006**<br>Nowak, *Science* **314**, 1560 (2006) "Five rules for the evolution of cooperation" |  | 없음 (Science 유료) |
-| 1.7 ✅ | **Allen 2017**<br>Allen et al., *Nature* **544**, 227 (2017) |  | 있음 |
-| 1.8 ✅ | **Rand & Nowak 2013**<br>Rand & Nowak, *Trends Cogn. Sci.* **17**, 413 (2013) |  | 있음 |
-| 1.9 ✅ | **Hauert & Szabó 2025**<br>Hauert & Szabó, *Phys. Rev. E* **111**, 054308 (2025) | 최근 PRE 양식 참고용 | 있음 |
-| 1.10 ✅ | **Molander 1985**<br>Molander, *J. Conflict Resolut.* **29**, 611 (1985) "The optimal level of generosity in a selfish, uncertain environment" | 잡음 속 관용의 최적값 | 없음 |
-| 1.11 ✅ | **Watts & Strogatz 1998**<br>Watts & Strogatz, *Nature* **393**, 440 (1998) | small-world | 없음 |
-| 1.12 ✅ | **Barabási & Albert 1999**<br>Barabási & Albert, *Science* **286**, 509 (1999) | scale-free | 없음 |
-| 1.13 ⚠️ | **Erdős & Rényi 1959**<br>Erdős & Rényi, *Publ. Math. Debrecen* **6**, 290 (1959) | random graph (서지는 표준 인용, 원문 미확인) | 없음 |
-
-### 4.2 Reviews
-
-| # | 논문 | 핵심 | PDF |
-|---|---|---|---|
-| 2.1 ✅ | **Szabó & Fáth 2007**<br>Szabó & Fáth, *Phys. Rep.* **446**, 97 (2007) |  | 있음 |
-| 2.2 ✅ | **Perc 2017**<br>Perc, Jordan, Rand, Wang, Boccaletti, Szolnoki, *Phys. Rep.* **687**, 1 (2017) |  | 있음 |
-
-### 4.3 Theory tools
-
-게임과 무관하게 쓰는 계산 도구.
-
-| # | 논문 | 핵심 | PDF |
-|---|---|---|---|
-| 3.1 ✅ | **Hinrichsen 2000**<br>Hinrichsen, *Adv. Phys.* **49**, 815 (2000) | DP 지수 표(2차원: β=0.584, ν⊥=0.734, ν∥=1.295, δ=0.451, θ=0.230, σ=2.18), spreading, cluster mass $M$, external field $\rho\simeq hM$ | 있음 |
-| 3.2 ⚠️ | **Lübeck 2004**<br>Lübeck, "Universal scaling behavior of non-equilibrium phase transitions", Int. J. Mod. Phys. B (2004), arXiv:cond-mat/0501259 | 같은 지수의 정밀값, field scaling | 있음 |
-| 3.3 ⚠️ | **Lübeck & Willmann 2002**<br>Lübeck & Willmann, J. Phys. A (2002), arXiv:cond-mat/0210403 | $\rho\sim h^{\beta/\sigma}$, $\gamma=\sigma-\beta$ | 있음 |
-| 3.4 ✅ | **Traulsen 2006**<br>Traulsen, Nowak, Pacheco, *Phys. Rev. E* **74**, 011909 (2006) | Fermi mean-field $\dot x=x(1-x)\tanh[(\pi_C-\pi_D)/2K]$, fixation probability | 있음 |
-| 3.5 ✅ | **Szabó & Tőke 1998**<br>Szabó & Tőke, *Phys. Rev. E* **58**, 69 (1998) | Fermi rule의 공간 PD 원조, DP 전이 | 있음 |
-| 3.6 ⚠️ | **Szabó 2005**<br>Szabó, Vukov, Szolnoki, Phys. Rev. E (2005), arXiv:cond-mat/0506433 | noise $K$와 격자 구조에 따른 $b_c(K)$ | 있음 |
-| 3.7 ✅ | **Press & Dyson 2012**<br>Press & Dyson, *PNAS* **109**, 10409 (2012) | Zero-determinant 전략 | 없음 (PNAS 차단) |
-
-## 5. 다른 축으로 다시 보기
-
-같은 논문들을 model.md의 틀로 다시 묶은 것이다. **\*** = zealot·committed·강제 협력처럼 strategy가 고정된 협력자가 있음.
-
-### 5.1 Model axis: Game × Population structure
-
-| Game \ Structure | Well-mixed (infinite·finite) | Lattice | Complex network |
-|---|---|---|---|
-| One-shot PD (C/D) & other 2×2 games | Q1.2 Cardillo 2020\*, Q1.3 Masuda 2012\*, Q1.4 Nakajima 2014\*, 3.4 Traulsen 2006 | 1.2 Nowak & May 1992, 1.9 Hauert & Szabó 2025, 3.5 Szabó & Tőke 1998, 3.6 Szabó 2005, Q2.1 Kim 2002, Q2.2 Szolnoki 2013(public goods), Q1.7 Yang 2015 | Q1.2 Cardillo 2020\*, 1.3 Santos & Pacheco 2005, 1.4 Santos 2006, 1.5 Ohtsuki 2006, 1.7 Allen 2017, Q3.2 Simko 2013 |
-| Iterated-game strategies (TFT·ALLC·ALLD·GTFT·reactive) | S1.3 Imhof 2005, S1.4 Nowak 2004, S1.5 Toupo 2015, S1.6 Yi 2016, S2.1 Nowak & Sigmund 1992, S2.4 Zagorsky 2013, S2.5 Martinez-Vaquero 2015, 1.1 Axelrod & Hamilton 1981, 1.10 Molander 1985, 3.7 Press & Dyson 2012 | S1.1 Szolnoki 2009, **S1.2 Szabó 2000\*** | **Q1.1 He 2024\***, S2.7 Gianetto 2015 |
-| Opinion·convention models | Q1.5 Xie 2011\* | | Q1.5 Xie 2011\* (ER·SF) |
-
-**그 밖**: 실험 Q1.6 Centola 2018\*, S2.3 Fudenberg 2012, Q3.1 Fowler 2010 / 이론 도구 3.1–3.3 / 리뷰 2.1 Szabó & Fáth 2007, 2.2 Perc 2017, 1.6 Nowak 2006, 1.8 Rand & Nowak 2013, S2.6 Hilbe 2018 / network 모형 1.11–1.13 / 잡음 토너먼트 S2.2 Wu & Axelrod 1995.
-
-**아직 빈 칸**: 모델은 아직 정하지 않았다. TFT·ALLD 사이에 늘 협력하는 ALLC를 고정해 두고 격자·network에서 보는 설정은 이 표에서 "반복 게임 전략 × 격자·network, \*" 칸에 해당하며, 이 칸에는 S1.2 Szabó 2000(격자, 확률 $p$로 협력 강제, DP)와 Q1.1 He 2024(구조 집단의 committed minority)만 있다.
-
-### 5.2 Update rule
-
-한 사람이 언제, 누구를 보고 strategy를 바꾸는지 정하는 규칙(model 4.2절). 원문에서 확인한 것만.
-
-| Update rule | 논문 |
-|---|---|
-| Fermi rule (pairwise comparison) | Q1.2 Cardillo 2020, S1.1 Szolnoki 2009, 3.4 Traulsen 2006, 3.5 Szabó & Tőke 1998, 3.6 Szabó 2005 (Masuda는 Moran과 같은 결과임을 확인용으로) |
-| Imitate the best (deterministic) | 1.2 Nowak & May 1992, S1.2 Szabó 2000, Q2.1 Kim 2002 (Kim은 mutation 추가) |
-| Moran / Death–Birth / Birth–Death | Q1.3 Masuda 2012, Q1.4 Nakajima 2014, 1.5 Ohtsuki 2006 |
-| Replicator (infinite population) | S1.5 Toupo 2015, S2.4 Zagorsky 2013 |
-| Speaker–listener (opinion) | Q1.5 Xie 2011 |
-| Comparison of rules | Q1.1 He 2024, Q1.2 Cardillo 2020 (부록 BD), 1.5 Ohtsuki 2006 |
-
-### 5.3 Topic axis
-
-| Topic | 논문 |
-|---|---|
-| Critical mass: 고정된 소수가 몇 %면 전체가 바뀌나 | Q1.1–Q1.7, S1.2 Szabó 2000 |
-| Time scale: 붕괴·회복·평형까지 걸리는 시간 | Q2.1 Kim 2002, Q2.2 Szolnoki 2013, S2.4 Zagorsky 2013, Q1.2 Cardillo 2020(transient time) |
-| Individual influence: 한 사람(한 자리)이 전체에 남기는 영향 | Q2.1 Kim 2002, Q3.1 Fowler 2010, Q3.2 Simko 2013 |
-| Forgiveness strategies | S2.1–S2.7, S1.6 Yi 2016, 1.10 Molander 1985, 3.7 Press & Dyson 2012 |
-| Three-strategy dynamics (TFT·ALLD·ALLC) | S1.1–S1.6 |
-| Background | 1, 2, 3 |
-
-### 5.4 Conclusion axis: 이 분야가 얻는 physical results
+### 2.1 종류와 정의
 
 PRE 논문은 보통 아래 중 하나 이상을 정량적으로 낸다.
 
@@ -192,9 +55,11 @@ PRE 논문은 보통 아래 중 하나 이상을 정량적으로 낸다.
 | Scaling law (time·size) | fixation 확률·시간의 $N$ 의존, 합의 시간, 침투 속도, 붕괴·회복 시간의 비대칭 | 3.4 Traulsen 2006, Q1.5 Xie 2011 (≈10%에서 합의 시간 급감), Q2.1 Kim 2002, Q2.2 Szolnoki 2013 |
 | Order of transition & patterns | 연속 대 불연속, tipping point 유무, cycle·limit cycle, 협력 덩어리의 percolation, 공간 패턴 | Q1.2 Cardillo 2020 (stag hunt엔 있고 PD엔 없음), S1.3 Imhof 2005, S1.5 Toupo 2015, Q1.7 Yang 2015, 1.2 Nowak & May 1992, Q2.2 Szolnoki 2013 |
 
+이 다섯 개 말고 칸이 셋 더 있다: **Mechanism effect**(어떤 장치가 협력 수준을 올리거나 내린다, 최적값이 있다), **Method·concept**(분석 기법·지표·개념), **실험·리뷰**. 앞의 다섯이 물리 결론이고, Mechanism effect는 분야에서 가장 흔한 결론이다(2.2).
+
 새 주제를 고를 때는 그 현상에서 이 중 무엇(phase diagram, exponent·universality class, scaling law)이 나올 수 있는지를 함께 본다.
 
-### 5.5 Conclusion types의 실제 비율
+### 2.2 분야 전체에서의 비율 (PRE·PRR 155편)
 
 arXiv에서 초록에 evolutionary game / prisoner's dilemma / public goods game / snowdrift가 들어 있고(분야 physics.soc-ph, q-bio.PE, cond-mat.stat-mech, nlin.AO), DOI나 journal_ref로 PRE·PRR 출판이 확인된 논문 전부(1999–2026, 155편)를 초록으로 분류했다. 한 편에 주된 결론 하나만 셌다. 위 다섯 종류에 안 맞는 것이 많아 두 칸을 더했다: **Mechanism effect**(어떤 장치가 협력 수준을 올리거나 내리거나 최적값을 갖는다는 결론), **Method·concept**(분석 기법, 안정성 개념, network 추론 등).
 
@@ -374,7 +239,163 @@ arXiv에서 초록에 evolutionary game / prisoner's dilemma / public goods game
 
 </details>
 
-## 6. 기타
+### 2.3 우리 ref(Q·S 24편)의 분포
+
+초록을 보고 주된 결론 하나만 붙였다(Claude 판단; 원문 PDF가 없는 S1.3·S1.4·S2.1·S2.2·S2.3·Q3.1은 서지와 알려진 내용으로).
+
+| Conclusion type | 편수 | 논문 |
+|---|---|---|
+| Phase transition·universality | 1 | S1.2 |
+| Phase diagram | 1 | S1.1 |
+| Effect of structure | 1 | S2.7 |
+| Scaling law | 4 | Q1.4, Q1.5, Q2.1, S1.4 |
+| Order·pattern | 5 | Q1.1, Q1.2, Q1.7, S1.3, S1.5 |
+| Mechanism effect | 7 | Q1.3, Q2.2, S1.6, S2.1, S2.2, S2.4, S2.5 |
+| 실험 | 3 | Q1.6, Q3.1, S2.3 |
+| 리뷰 | 1 | S2.6 |
+| Method·concept | 1 | Q3.2 |
+
+## 3. Question axis
+
+### Q1. Critical mass
+
+고정된 협력자가 몇 %면 사회가 바뀌나. 가장 붐비는 곳이라 차별점이 반드시 필요하다.
+
+| # | 논문 | 핵심 | 결론 종류 | PDF |
+|---|---|---|---|---|
+| Q1.1 ✅ | **He 2024**<br>He, Shen, Shi, Tanimoto, *Phys. Rev. Research* **6**, 013062 (2024) | 반복 PD + committed minority. 무조건 협력자 소수가 약한 모방에서 전체 협력 유도; 구조 집단에서 committed 조건부 협력자가 너무 많으면 오히려 방해. **critical mass를 반복 PD에서 다룸** | Order·pattern | 있음 |
+| Q1.2 ✅ | **Cardillo 2020**<br>Cardillo & Masuda, *Phys. Rev. Research* **2**, 023305 (2020) | Stag hunt엔 tipping point, **잘 섞인 PD·hawk-dove엔 (Fermi rule, 선택을 약하게 해도) critical mass 없음**; PD도 BA network에선 zealot ≳25%에서 협력 증가. | Order·pattern | 있음 |
+| Q1.3 ✅ | **Masuda 2012**<br>Masuda, *Sci. Rep.* **2**, 646 (2012) | 소수의 (불완전) zealous cooperator로 집단 협력. 원조 격 | Mechanism effect | 있음 |
+| Q1.4 ✅ | **Nakajima 2014**<br>Nakajima & Masuda, *J. Math. Biol.* (2014) | Q1.3의 유한 집단판 | Scaling law | 있음 |
+| Q1.5 ✅ | **Xie 2011**<br>Xie, Sreenivasan, Korniss et al., *Phys. Rev. E* **84**, 011130 (2011) | 의견 동역학, committed ≈10% 넘으면 합의 시간 급감. PRE의 "10%" 고전, Intro 동기 | Scaling law | 있음 |
+| Q1.6 ✅ | **Centola 2018**<br>Centola, Becker, Brackbill, Baronchelli, *Science* **360**, 1116 (2018) | 실험: 약 25%에서 tipping point. Intro·Discussion | 실험 | 있음 |
+| Q1.7 ⚠️ | **Yang 2015**<br>Yang, Rong, Wang, "Cooperation percolation in spatial PD game", arXiv:1503.00143 | 초기 협력 비율 임계값 넘으면 spanning cluster → 협력 덩어리 형성을 percolation으로 본 예 | Order·pattern | 있음 |
+| (S1.2) | **Szabó 2000** → S1 | 격자에서 확률 $p$로 협력을 강제 → DP 전이 | Phase transition·universality | |
+
+### Q2. Time scale
+
+협력의 붕괴·회복과 보상까지 걸리는 시간. 같은 질문을 직접 한 논문은 못 찾았다.
+
+| # | 논문 | 핵심 | 결론 종류 | PDF |
+|---|---|---|---|---|
+| Q2.1 ✅ | **Kim 2002**<br>Kim, Trusina, Holme, Minnhagen, Chung, Choi, *Phys. Rev. E* **66**, 021907 (2002) | small-world PD + 영향력 큰 노드. **협력 붕괴는 갑자기, 회복은 오래**. 회복 시간이 장거리 연결 수에 비단조. | Scaling law | 있음 |
+| Q2.2 ⚠️ | **Szolnoki 2013**<br>Szolnoki & Perc, "Decelerated invasion and waning moon patterns in PGG with delayed distribution", arXiv:1305.1288 | 보상이 늦게 오면 중간 지연에서 협력 증가, 긴 지연은 역효과 | Mechanism effect | 있음 |
+| (S2.4) | **Zagorsky 2013** → S2 | 용서는 단기 손해 → 장기 이득 | Mechanism effect | |
+
+### Q3. Individual influence
+
+한 사람(한 자리)의 행동이 집단 전체의 협력에 얼마나 퍼지나.
+
+| # | 논문 | 핵심 | 결론 종류 | PDF |
+|---|---|---|---|---|
+| Q3.1 ✅ | **Fowler 2010**<br>Fowler & Christakis, *PNAS* **107**, 5334 (2010) "Cooperative behavior cascades in human social networks", doi:10.1073/pnas.0913149107 | 실험: 협력이 **3단계 거리까지** 전파. 비협력도 똑같이 전파 | 실험 | 없음 (PNAS 차단) |
+| Q3.2 ✅ | **Simko 2013**<br>Simko & Csermely, *PLoS ONE* **8**, e67159 (2013) | 한 노드의 배신이 전체 협력을 깨는 능력 = game centrality. | Method·concept | 있음 |
+| (Q2.1) | **Kim 2002** → Q2 | 영향력 있는 한 노드가 전체 협력을 흔든다 | Scaling law | |
+
+## 4. Strategy axis
+
+### S1. Three strategies: TFT · ALLD · ALLC
+
+반복 게임의 세 전략(조건부 협력, 무조건 배신, 무조건 협력)을 함께 다룬 연구.
+
+| # | 논문 | 핵심 | 결론 종류 | PDF |
+|---|---|---|---|---|
+| S1.1 ✅ | **Szolnoki 2009**<br>Szolnoki, Perc, Szabó, *Phys. Rev. E* **80**, 056104 (2009) | 격자·random regular graph b–c phase diagram: coexistence·absorbing·oscillation. 감시 비용 있으면 협력자 한 명이 TFT 집단 침투 | Phase diagram | 있음 |
+| S1.2 ✅ | **Szabó 2000**<br>Szabó, Antal, Szabó, Droz, *Phys. Rev. E* **62**, 1095 (2000) | C·D·TFT를 d=1,2,3 격자에. **확률 p로 무조건 협력시키는 external constraint** → 전략 소멸 phase transition, **directed percolation universality class**. "협력을 강제해도 늘 좋아지진 않는다" | Phase transition·universality | 있음 |
+| S1.3 ✅ | **Imhof 2005**<br>Imhof, Fudenberg, Nowak, *PNAS* **102**, 10797 (2005), doi:10.1073/pnas.0502589102 | ALLD→TFT→ALLC→ALLD cycle. **ALLC가 TFT 사이에 neutral drift로 퍼지면 ALLD가 들어온다** | Order·pattern | 없음 (PNAS가 자동 다운로드 차단) |
+| S1.4 ✅ | **Nowak 2004**<br>Nowak, Sasaki, Taylor, Fudenberg, *Nature* **428**, 646 (2004) | 유한 집단에서 TFT가 ALLD를 이길 조건, 1/3 rule | Scaling law | 없음 (Nature 유료) |
+| S1.5 ⚠️ | **Toupo 2015**<br>Toupo, Rand 외, "Limit cycles sparked by mutation in the repeated PD", arXiv:1501.05715 | S1.3의 cycle이 mutation 모형과 무관하게 유지 | Order·pattern | 있음 |
+| S1.6 ⚠️ | **Yi 2016**<br>Yi, Baek, Choi, "Combination with anti-tit-for-tat remedies problems of tit-for-tat", arXiv:1610.07406 (J. Theor. Biol. 투고판) | TFT 집단이 ALLC로 표류하는 문제와 교정 전략. | Mechanism effect | 있음 |
+
+> **S1.2**: C·D·TFT 격자에서 확률 $p$로 무조건 협력을 강제한다(고정된 ALLC 비율과 같은 장치). 고정된 협력자가 만드는 전이를 DP universality class로 말한 선례.
+>
+> **S1.3·S1.6 주의**: 늘 협력하는 ALLC는 오히려 배신자를 부른다. "ALLC가 협력을 돕는다"는 쪽의 주제를 잡으면 정면으로 부딪치는 결과.
+
+### S2. Forgiveness
+
+상대의 배신을 일부 넘겨 주는 전략(GTFT, 사과·용서 등) 자체를 다룬 연구.
+
+| # | 논문 | 핵심 | 결론 종류 | PDF |
+|---|---|---|---|---|
+| S2.1 ✅ | **Nowak & Sigmund 1992**<br>Nowak & Sigmund, *Nature* **355**, 250 (1992) "Tit for tat in heterogeneous populations" | TFT는 Generous TFT로 가는 축 | Mechanism effect | 없음 (Nature 유료) |
+| S2.2 ✅ | **Wu & Axelrod 1995**<br>Wu & Axelrod, *J. Conflict Resolut.* **39**, 183 (1995) | 잡음 속 IPD: generous·contrite TFT, Pavlov | Mechanism effect | 없음 (유료) |
+| S2.3 ✅ | **Fudenberg 2012**<br>Fudenberg, Rand, Dreber, *Am. Econ. Rev.* **102**, 720 (2012) "Slow to anger and fast to forgive" | 인간 실험: 성공 전략은 첫 배신에 관대하고 용서함 | 실험 | 없음 (Harvard DASH 차단) |
+| S2.4 ✅ | **Zagorsky 2013**<br>Zagorsky, Reiter, Chatterjee, Nowak, *PLoS ONE* (2013) "Forgiver triumphs in alternating PD" | 용서는 단기 손해·장기 이득 → **용서의 시간 척도에 가장 가까운 결과** | Mechanism effect | 있음 |
+| S2.5 ✅ | **Martinez-Vaquero 2015**<br>Martinez-Vaquero, Han, Pereira, Lenaerts, *Sci. Rep.* **5**, 10639 (2015) | 사과 비용·진정성 임계값 | Mechanism effect | 있음 |
+| S2.6 ✅ | **Hilbe 2018**<br>Hilbe, Chatterjee, Nowak, *Nat. Hum. Behav.* **2**, 469 (2018) | 리뷰: partner 전략만 협력 진화 허용 | 리뷰 | 있음 |
+| S2.7 ✅ | **Gianetto 2015**<br>Gianetto & Heydari, *Sci. Rep.* **5**, 9340 (2015) "Network modularity is essential for evolution of cooperation under uncertainty" | 네트워크에서 trust·reciprocity·forgiveness; 잡음 속에서 용서가 먼저 출현 | Effect of structure | 있음 |
+
+## 5. Background
+
+### 5.1 Classics
+
+| # | 논문 | 핵심 | PDF |
+|---|---|---|---|
+| 1.1 ✅ | **Axelrod & Hamilton 1981**<br>Axelrod & Hamilton, *Science* **211**, 1390 (1981) |  | 있음 |
+| 1.2 ✅ | **Nowak & May 1992**<br>Nowak & May, *Nature* **359**, 826 (1992) "Evolutionary games and spatial chaos" |  | 없음 (Nature 유료) |
+| 1.3 ✅ | **Santos & Pacheco 2005**<br>Santos & Pacheco, *Phys. Rev. Lett.* **95**, 098104 (2005) | scale-free network가 협력 촉진 | 없음 |
+| 1.4 ✅ | **Santos 2006**<br>Santos, Pacheco, Lenaerts, *PNAS* **103**, 3490 (2006) "Evolutionary dynamics of social dilemmas in structured heterogeneous populations" |  | 있음 |
+| 1.5 ✅ | **Ohtsuki 2006**<br>Ohtsuki, Hauert, Lieberman, Nowak, *Nature* **441**, 502 (2006) | b/c > k | 있음 |
+| 1.6 ✅ | **Nowak 2006**<br>Nowak, *Science* **314**, 1560 (2006) "Five rules for the evolution of cooperation" |  | 없음 (Science 유료) |
+| 1.7 ✅ | **Allen 2017**<br>Allen et al., *Nature* **544**, 227 (2017) |  | 있음 |
+| 1.8 ✅ | **Rand & Nowak 2013**<br>Rand & Nowak, *Trends Cogn. Sci.* **17**, 413 (2013) |  | 있음 |
+| 1.9 ✅ | **Hauert & Szabó 2025**<br>Hauert & Szabó, *Phys. Rev. E* **111**, 054308 (2025) | 최근 PRE 양식 참고용 | 있음 |
+| 1.10 ✅ | **Molander 1985**<br>Molander, *J. Conflict Resolut.* **29**, 611 (1985) "The optimal level of generosity in a selfish, uncertain environment" | 잡음 속 관용의 최적값 | 없음 |
+| 1.11 ✅ | **Watts & Strogatz 1998**<br>Watts & Strogatz, *Nature* **393**, 440 (1998) | small-world | 없음 |
+| 1.12 ✅ | **Barabási & Albert 1999**<br>Barabási & Albert, *Science* **286**, 509 (1999) | scale-free | 없음 |
+| 1.13 ⚠️ | **Erdős & Rényi 1959**<br>Erdős & Rényi, *Publ. Math. Debrecen* **6**, 290 (1959) | random graph (서지는 표준 인용, 원문 미확인) | 없음 |
+
+### 5.2 Reviews
+
+| # | 논문 | 핵심 | PDF |
+|---|---|---|---|
+| 2.1 ✅ | **Szabó & Fáth 2007**<br>Szabó & Fáth, *Phys. Rep.* **446**, 97 (2007) |  | 있음 |
+| 2.2 ✅ | **Perc 2017**<br>Perc, Jordan, Rand, Wang, Boccaletti, Szolnoki, *Phys. Rep.* **687**, 1 (2017) |  | 있음 |
+
+### 5.3 Theory tools
+
+게임과 무관하게 쓰는 계산 도구.
+
+| # | 논문 | 핵심 | PDF |
+|---|---|---|---|
+| 3.1 ✅ | **Hinrichsen 2000**<br>Hinrichsen, *Adv. Phys.* **49**, 815 (2000) | DP 지수 표(2차원: β=0.584, ν⊥=0.734, ν∥=1.295, δ=0.451, θ=0.230, σ=2.18), spreading, cluster mass $M$, external field $\rho\simeq hM$ | 있음 |
+| 3.2 ⚠️ | **Lübeck 2004**<br>Lübeck, "Universal scaling behavior of non-equilibrium phase transitions", Int. J. Mod. Phys. B (2004), arXiv:cond-mat/0501259 | 같은 지수의 정밀값, field scaling | 있음 |
+| 3.3 ⚠️ | **Lübeck & Willmann 2002**<br>Lübeck & Willmann, J. Phys. A (2002), arXiv:cond-mat/0210403 | $\rho\sim h^{\beta/\sigma}$, $\gamma=\sigma-\beta$ | 있음 |
+| 3.4 ✅ | **Traulsen 2006**<br>Traulsen, Nowak, Pacheco, *Phys. Rev. E* **74**, 011909 (2006) | Fermi mean-field $\dot x=x(1-x)\tanh[(\pi_C-\pi_D)/2K]$, fixation probability | 있음 |
+| 3.5 ✅ | **Szabó & Tőke 1998**<br>Szabó & Tőke, *Phys. Rev. E* **58**, 69 (1998) | Fermi rule의 공간 PD 원조, DP 전이 | 있음 |
+| 3.6 ⚠️ | **Szabó 2005**<br>Szabó, Vukov, Szolnoki, Phys. Rev. E (2005), arXiv:cond-mat/0506433 | noise $K$와 격자 구조에 따른 $b_c(K)$ | 있음 |
+| 3.7 ✅ | **Press & Dyson 2012**<br>Press & Dyson, *PNAS* **109**, 10409 (2012) | Zero-determinant 전략 | 없음 (PNAS 차단) |
+
+## 6. 모델로 다시 보기
+
+같은 논문들을 model.md의 틀로 다시 묶은 것이다. **\*** = zealot·committed·강제 협력처럼 strategy가 고정된 협력자가 있음.
+
+### 6.1 Model axis: Game × Population structure
+
+| Game \ Structure | Well-mixed (infinite·finite) | Lattice | Complex network |
+|---|---|---|---|
+| One-shot PD (C/D) & other 2×2 games | Q1.2 Cardillo 2020\*, Q1.3 Masuda 2012\*, Q1.4 Nakajima 2014\*, 3.4 Traulsen 2006 | 1.2 Nowak & May 1992, 1.9 Hauert & Szabó 2025, 3.5 Szabó & Tőke 1998, 3.6 Szabó 2005, Q2.1 Kim 2002, Q2.2 Szolnoki 2013(public goods), Q1.7 Yang 2015 | Q1.2 Cardillo 2020\*, 1.3 Santos & Pacheco 2005, 1.4 Santos 2006, 1.5 Ohtsuki 2006, 1.7 Allen 2017, Q3.2 Simko 2013 |
+| Iterated-game strategies (TFT·ALLC·ALLD·GTFT·reactive) | S1.3 Imhof 2005, S1.4 Nowak 2004, S1.5 Toupo 2015, S1.6 Yi 2016, S2.1 Nowak & Sigmund 1992, S2.4 Zagorsky 2013, S2.5 Martinez-Vaquero 2015, 1.1 Axelrod & Hamilton 1981, 1.10 Molander 1985, 3.7 Press & Dyson 2012 | S1.1 Szolnoki 2009, **S1.2 Szabó 2000\*** | **Q1.1 He 2024\***, S2.7 Gianetto 2015 |
+| Opinion·convention models | Q1.5 Xie 2011\* | | Q1.5 Xie 2011\* (ER·SF) |
+
+**그 밖**: 실험 Q1.6 Centola 2018\*, S2.3 Fudenberg 2012, Q3.1 Fowler 2010 / 이론 도구 3.1–3.3 / 리뷰 2.1 Szabó & Fáth 2007, 2.2 Perc 2017, 1.6 Nowak 2006, 1.8 Rand & Nowak 2013, S2.6 Hilbe 2018 / network 모형 1.11–1.13 / 잡음 토너먼트 S2.2 Wu & Axelrod 1995.
+
+**아직 빈 칸**: 모델은 아직 정하지 않았다. TFT·ALLD 사이에 늘 협력하는 ALLC를 고정해 두고 격자·network에서 보는 설정은 이 표에서 "반복 게임 전략 × 격자·network, \*" 칸에 해당하며, 이 칸에는 S1.2 Szabó 2000(격자, 확률 $p$로 협력 강제, DP)와 Q1.1 He 2024(구조 집단의 committed minority)만 있다.
+
+### 6.2 Update rule
+
+한 사람이 언제, 누구를 보고 strategy를 바꾸는지 정하는 규칙(model 4.2절). 원문에서 확인한 것만.
+
+| Update rule | 논문 |
+|---|---|
+| Fermi rule (pairwise comparison) | Q1.2 Cardillo 2020, S1.1 Szolnoki 2009, 3.4 Traulsen 2006, 3.5 Szabó & Tőke 1998, 3.6 Szabó 2005 (Masuda는 Moran과 같은 결과임을 확인용으로) |
+| Imitate the best (deterministic) | 1.2 Nowak & May 1992, S1.2 Szabó 2000, Q2.1 Kim 2002 (Kim은 mutation 추가) |
+| Moran / Death–Birth / Birth–Death | Q1.3 Masuda 2012, Q1.4 Nakajima 2014, 1.5 Ohtsuki 2006 |
+| Replicator (infinite population) | S1.5 Toupo 2015, S2.4 Zagorsky 2013 |
+| Speaker–listener (opinion) | Q1.5 Xie 2011 |
+| Comparison of rules | Q1.1 He 2024, Q1.2 Cardillo 2020 (부록 BD), 1.5 Ohtsuki 2006 |
+
+## 7. 기타
 
 - **PDF 없는 것 (9편)**: S1.3, S1.4, S2.1, S2.2, S2.3, Q3.1, 1.2, 1.3, 1.6. 유료이거나 출판사가 자동 다운로드를 막음. 학교 망에서 DOI로 받아 같은 폴더에 같은 번호로 넣으면 된다.
 - **확인 못 해서 뺀 것**: APS DOI 10.1103/rc7n-bwr1 (committed cooperators가 oscillating tragedy of the commons를 없앤다는 초록): 저널·연도 확인 실패.
