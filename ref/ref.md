@@ -4,18 +4,29 @@
 
 ## 1. 한눈에
 
+**Question axis (Q)**: 무엇을 묻나
+
 | 폴더 | 내용 | 선행연구 밀도 |
 |---|---|---|
 | `Q1_critical_mass/` | **Critical mass**: 고정된 소수가 몇 %면 전체가 바뀌나 | 붐빔 (Q1.1, Q1.2, Q1.3, S1.2) |
 | `Q2_payoff_timescale/` | **Time scale**: 붕괴·회복·보상까지 걸리는 시간 | 직접 다룬 논문 못 찾음 (가까운 것 Q2.1, S2.4) |
 | `Q3_individual_legacy/` | **Individual influence**: 한 사람이 전체에 남기는 영향 | 실험(Q3.1)·배신자 중심성(Q3.2)만; 협력자 한 명을 시뮬레이션으로 잰 것은 못 찾음 |
-| `S1_TFT_ALLD_ALLC/` | **Three strategies**: TFT·ALLD·ALLC를 함께 | |
-| `S2_forgiveness/` | **Forgiveness**: GTFT, 사과·용서 전략 | |
-| `1_classics/` | **Classics**: network 위 협력 진화의 출발점, network 모형 | |
-| `2_reviews/` | **Reviews**: Phys. Rep. 리뷰 | |
-| `3_theory_tools/` | **Theory tools**: absorbing transition scaling, external field, fixation | |
 
-- **Q**(Question axis)는 무엇을 묻는지, **S**(Strategy axis)는 어떤 strategy를 넣는지로 나눈 것이다. 1–3은 주제와 무관한 기초.
+**Strategy axis (S)**: 어떤 strategy를 넣나
+
+| 폴더 | 내용 |
+|---|---|
+| `S1_TFT_ALLD_ALLC/` | **Three strategies**: TFT·ALLD·ALLC를 함께 |
+| `S2_forgiveness/` | **Forgiveness**: GTFT, 사과·용서 전략 |
+
+**Background (1–3)**: 주제와 무관한 기초
+
+| 폴더 | 내용 |
+|---|---|
+| `1_classics/` | **Classics**: network 위 협력 진화의 출발점, network 모형 |
+| `2_reviews/` | **Reviews**: Phys. Rep. 리뷰 |
+| `3_theory_tools/` | **Theory tools**: absorbing transition scaling, external field, fixation |
+
 - 한 논문이 두 곳에 걸치면 한 곳에 두고, 다른 곳에는 (번호)로 가리킨다.
 
 ## 2. Question axis
