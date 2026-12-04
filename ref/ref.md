@@ -4,9 +4,11 @@
 
 ## 1. 한눈에
 
-**Question × Conclusion type**: 무엇을 바꿔 보며 묻고(행), 어떤 종류의 결론을 냈나(열).
+**Question × Conclusion type**: 무엇을 바꿔 보며 묻고(행), 어떤 종류의 결론을 냈나(열). PRE·PRR 표본 155편.
 
-숫자: PRE·PRR 표본 155편
+<p align="center"><img src="https://raw.githubusercontent.com/MaryDenyaGoyio/T4T/main/ref/fig_question_conclusion.png" alt="Question × Conclusion type" width="760"></p>
+
+<details><summary>같은 내용의 표</summary>
 
 | Question | Phase transition·universality | Phase diagram | Effect of structure | Scaling law | Order·pattern | Mechanism effect |  | 합계 |
 |---|---|---|---|---|---|---|---|---|
@@ -22,6 +24,8 @@
 | *이론* 방법 | 0 | 1 | 0 | 0 | 1 | 0 | │ | 7 |
 | ─ | ─ | ─ | ─ | ─ | ─ | ─ | ─ | ─ |
 | **합계** | **8** | **9** | **26** | **13** | **34** | **55** | │ | **155** |
+
+</details>
 
 - 표본에서 결론이 방법·지표인 논문(Method·concept) 10편은 열에서 뺐다. 표본 편수에는 들어 있다.
 - 행은 표본 155편에 "무엇을 바꿔 보며 묻나"를 하나씩 붙여 묶은 것이다. 한 논문은 주된 것 하나에만 센다.
