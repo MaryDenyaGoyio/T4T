@@ -6,26 +6,23 @@
 
 **Question × Conclusion type**: 무엇을 바꿔 보며 묻고(행), 어떤 종류의 결론을 냈나(열). PRE·PRR 표본 155편.
 
-<p align="center"><img src="https://raw.githubusercontent.com/MaryDenyaGoyio/T4T/main/ref/fig_question_conclusion.png" alt="Question × Conclusion type" width="760"></p>
-
-<details><summary>같은 내용의 표</summary>
-
-| Question | Phase transition·universality | Phase diagram | Effect of structure | Scaling law | Order·pattern | Mechanism effect |  | 합계 |
-|---|---|---|---|---|---|---|---|---|
-| **Q1** Mechanism | 1 | 0 | 2 | 0 | 4 | 22 | │ | 29 |
-| **Q2** Structure | 0 | 3 | 20 | 1 | 5 | 2 | │ | 31 |
-| **Q3** Strategy set | 0 | 4 | 0 | 1 | 9 | 7 | │ | 22 |
-| **Q4** Heterogeneity | 1 | 0 | 1 | 0 | 3 | 13 | │ | 19 |
-| **Q5** Coupled dynamics | 2 | 0 | 2 | 0 | 2 | 5 | │ | 12 |
-| **Q6** Time | 0 | 0 | 0 | 0 | 4 | 4 | │ | 8 |
-| **Q7** Fixed agents | 1 | 0 | 1 | 1 | 2 | 1 | │ | 6 |
-| **Q8** Transition itself | 3 | 0 | 0 | 0 | 1 | 0 | │ | 4 |
-| *이론* 유한·잘 섞인 집단의 확률 이론 | 0 | 1 | 0 | 10 | 3 | 1 | │ | 17 |
-| *이론* 방법 | 0 | 1 | 0 | 0 | 1 | 0 | │ | 7 |
-| ─ | ─ | ─ | ─ | ─ | ─ | ─ | ─ | ─ |
+| Question | Phase transition<br>·universality | Phase<br>diagram | Effect of<br>structure | Scaling<br>law | Order<br>·pattern | Mechanism<br>effect | │ | 합계 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Q1** Mechanism | 1 | · | 2 | · | 4 | **22** | │ | 29 |
+| **Q2** Structure | · | 3 | **20** | 1 | 5 | 2 | │ | 31 |
+| **Q3** Strategy set | · | 4 | · | 1 | **9** | 7 | │ | 22 |
+| **Q4** Heterogeneity | 1 | · | 1 | · | 3 | **13** | │ | 19 |
+| **Q5** Coupled dynamics | 2 | · | 2 | · | 2 | 5 | │ | 12 |
+| **Q6** Time | · | · | · | · | 4 | 4 | │ | 8 |
+| **Q7** Fixed agents | 1 | · | 1 | 1 | 2 | 1 | │ | 6 |
+| **Q8** Transition itself | 3 | · | · | · | 1 | · | │ | 4 |
+| | | | | | | | │ | |
+| *이론: 유한·잘 섞인 집단의 확률 이론* | · | 1 | · | **10** | 3 | 1 | │ | 17 |
+| *이론: 방법* | · | 1 | · | · | 1 | · | │ | 7 |
+| | | | | | | | │ | |
 | **합계** | **8** | **9** | **26** | **13** | **34** | **55** | │ | **155** |
 
-</details>
+`·` = 0편. **굵은 숫자** = 9편 이상.
 
 - 표본에서 결론이 방법·지표인 논문(Method·concept) 10편은 열에서 뺐다. 표본 편수에는 들어 있다.
 - 행은 표본 155편에 "무엇을 바꿔 보며 묻나"를 하나씩 붙여 묶은 것이다. 한 논문은 주된 것 하나에만 센다.
