@@ -4,24 +4,24 @@
 
 | # | 파일 | 받은 곳 |
 |---|---|---|
-| Q1.1 | `Q1_critical_mass/Q1.1_He2024_PRR_committed_minorities_IPD.pdf` | <https://arxiv.org/abs/2307.08502> |
-| Q1.2 | `Q1_critical_mass/Q1.2_Cardillo2020_PRR_critical_mass_zealots.pdf` | <https://arxiv.org/abs/1912.00400> |
-| Q1.3 | `Q1_critical_mass/Q1.3_Masuda2012_SciRep_zealots.pdf` | <https://arxiv.org/abs/1207.2548> |
-| Q1.4 | `Q1_critical_mass/Q1.4_Nakajima2014_JMathBiol_finite_zealots.pdf` | <https://arxiv.org/abs/1308.2273> |
-| Q1.5 | `Q1_critical_mass/Q1.5_Xie2011_PRE_committed_minorities_consensus.pdf` | <https://arxiv.org/abs/1102.3931> |
-| Q1.6 | `Q1_critical_mass/Q1.6_Centola2018_Science_tipping_points.pdf` | <https://openaccess.city.ac.uk/id/eprint/20031/1/CM_CRO_Version.pdf> |
-| Q1.7 | `Q1_critical_mass/Q1.7_Yang2015_cooperation_percolation.pdf` | <https://arxiv.org/abs/1503.00143> |
-| Q2.1 | `Q2_payoff_timescale/Q2.1_Kim2002_PRE_asymmetric_influence_smallworld.pdf` | <https://arxiv.org/abs/cond-mat/0206533> |
-| Q2.2 | `Q2_payoff_timescale/Q2.2_Szolnoki2013_delayed_distribution_PGG.pdf` | <https://arxiv.org/abs/1305.1288> |
-| Q3.2 | `Q3_individual_legacy/Q3.2_Simko2013_PLoSONE_game_centrality.pdf` | <https://arxiv.org/abs/1304.3796> |
-| S1.1 | `S1_TFT_ALLD_ALLC/S1.1_Szolnoki2009_PRE_three_strategy_phase_diagrams.pdf` | <https://arxiv.org/abs/0910.4150> |
-| S1.2 | `S1_TFT_ALLD_ALLC/S1.2_Szabo2000_PRE_three_strategies_external_constraints.pdf` | <https://arxiv.org/abs/cond-mat/9911408> |
-| S1.5 | `S1_TFT_ALLD_ALLC/S1.5_Toupo2015_limit_cycles_IPD.pdf` | <https://arxiv.org/abs/1501.05715> |
-| S1.6 | `S1_TFT_ALLD_ALLC/S1.6_YiBaekChoi_JTB_anti_TFT.pdf` | <https://arxiv.org/abs/1610.07406> |
-| S2.4 | `S2_forgiveness/S2.4_Zagorsky2013_PLoSONE_forgiver_triumphs.pdf` | <https://arxiv.org/abs/1308.4256> |
-| S2.5 | `S2_forgiveness/S2.5_MartinezVaquero2015_SciRep_apology_forgiveness.pdf` | <https://www.nature.com/articles/srep10639.pdf> |
-| S2.6 | `S2_forgiveness/S2.6_Hilbe2018_NHB_partners_rivals.pdf` | <https://research-explorer.ista.ac.at/download/419/7052/2018_NatureHumanBeh_Hilbe.pdf> |
-| S2.7 | `S2_forgiveness/S2.7_Gianetto2015_SciRep_modularity_forgiveness.pdf` | <https://www.nature.com/articles/srep09340.pdf> |
+| Q1.1 | `Q1_mechanism/Q1.1_MartinezVaquero2015_SciRep_apology_forgiveness.pdf` | <https://www.nature.com/articles/srep10639.pdf> |
+| Q2.2 | `Q2_structure/Q2.2_Simko2013_PLoSONE_game_centrality.pdf` | <https://arxiv.org/abs/1304.3796> |
+| Q2.3 | `Q2_structure/Q2.3_Gianetto2015_SciRep_modularity_forgiveness.pdf` | <https://www.nature.com/articles/srep09340.pdf> |
+| Q3.1 | `Q3_strategy_set/Q3.1_Szolnoki2009_PRE_three_strategy_phase_diagrams.pdf` | <https://arxiv.org/abs/0910.4150> |
+| Q3.4 | `Q3_strategy_set/Q3.4_Toupo2015_limit_cycles_IPD.pdf` | <https://arxiv.org/abs/1501.05715> |
+| Q3.5 | `Q3_strategy_set/Q3.5_YiBaekChoi_JTB_anti_TFT.pdf` | <https://arxiv.org/abs/1610.07406> |
+| Q3.9 | `Q3_strategy_set/Q3.9_Zagorsky2013_PLoSONE_forgiver_triumphs.pdf` | <https://arxiv.org/abs/1308.4256> |
+| Q3.10 | `Q3_strategy_set/Q3.10_Hilbe2018_NHB_partners_rivals.pdf` | <https://research-explorer.ista.ac.at/download/419/7052/2018_NatureHumanBeh_Hilbe.pdf> |
+| Q4.1 | `Q4_heterogeneity/Q4.1_Kim2002_PRE_asymmetric_influence_smallworld.pdf` | <https://arxiv.org/abs/cond-mat/0206533> |
+| Q6.1 | `Q6_time/Q6.1_Szolnoki2013_delayed_distribution_PGG.pdf` | <https://arxiv.org/abs/1305.1288> |
+| Q7.1 | `Q7_fixed_agents/Q7.1_He2024_PRR_committed_minorities_IPD.pdf` | <https://arxiv.org/abs/2307.08502> |
+| Q7.2 | `Q7_fixed_agents/Q7.2_Cardillo2020_PRR_critical_mass_zealots.pdf` | <https://arxiv.org/abs/1912.00400> |
+| Q7.3 | `Q7_fixed_agents/Q7.3_Masuda2012_SciRep_zealots.pdf` | <https://arxiv.org/abs/1207.2548> |
+| Q7.4 | `Q7_fixed_agents/Q7.4_Nakajima2014_JMathBiol_finite_zealots.pdf` | <https://arxiv.org/abs/1308.2273> |
+| Q7.5 | `Q7_fixed_agents/Q7.5_Xie2011_PRE_committed_minorities_consensus.pdf` | <https://arxiv.org/abs/1102.3931> |
+| Q7.6 | `Q7_fixed_agents/Q7.6_Centola2018_Science_tipping_points.pdf` | <https://openaccess.city.ac.uk/id/eprint/20031/1/CM_CRO_Version.pdf> |
+| Q7.7 | `Q7_fixed_agents/Q7.7_Szabo2000_PRE_three_strategies_external_constraints.pdf` | <https://arxiv.org/abs/cond-mat/9911408> |
+| Q8.1 | `Q8_transition/Q8.1_Yang2015_cooperation_percolation.pdf` | <https://arxiv.org/abs/1503.00143> |
 | 1.1 | `1_classics/1.1_Axelrod1981_Science_evolution_of_cooperation.pdf` | <https://public.websites.umich.edu/~axe/research/Axelrod%20and%20Hamilton%20EC%201981.pdf> |
 | 1.4 | `1_classics/1.4_Santos2006_PNAS_heterogeneous.pdf` | <https://piccardi.faculty.polimi.it/VarieCsr/Papers/Santos_et_al_2006_PNAS.pdf> |
 | 1.5 | `1_classics/1.5_Ohtsuki2006_Nature_simple_rule.pdf` | <https://www.cs.princeton.edu/courses/archive/fall24/cos597C/bib/nature04605.pdf> |
