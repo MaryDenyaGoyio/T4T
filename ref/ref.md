@@ -8,18 +8,18 @@
 
 숫자: PRE·PRR 표본 155편
 
-| Question | 합계 | Phase transition·universality | Phase diagram | Effect of structure | Scaling law | Order·pattern | Mechanism effect |
-|---|---|---|---|---|---|---|---|
-| **Q1** Mechanism | 29 | 1 | 0 | 2 | 0 | 4 | 22 |
-| **Q2** Structure | 31 | 0 | 3 | 20 | 1 | 5 | 2 |
-| **Q3** Strategy set | 22 | 0 | 4 | 0 | 1 | 9 | 7 |
-| **Q4** Heterogeneity | 19 | 1 | 0 | 1 | 0 | 3 | 13 |
-| **Q5** Coupled dynamics | 12 | 2 | 0 | 2 | 0 | 2 | 5 |
-| **Q6** Time | 8 | 0 | 0 | 0 | 0 | 4 | 4 |
-| **Q7** Fixed agents | 6 | 1 | 0 | 1 | 1 | 2 | 1 |
-| **Q8** Transition itself | 4 | 3 | 0 | 0 | 0 | 1 | 0 |
-| *이론* 유한·잘 섞인 집단의 확률 이론 | 17 | 0 | 1 | 0 | 10 | 3 | 1 |
-| *이론* 방법 | 7 | 0 | 1 | 0 | 0 | 1 | 0 |
+| Question | Phase transition·universality | Phase diagram | Effect of structure | Scaling law | Order·pattern | Mechanism effect |  | 합계 |
+|---|---|---|---|---|---|---|---|---|
+| **Q1** Mechanism | 1 | 0 | 2 | 0 | 4 | 22 | │ | 29 |
+| **Q2** Structure | 0 | 3 | 20 | 1 | 5 | 2 | │ | 31 |
+| **Q3** Strategy set | 0 | 4 | 0 | 1 | 9 | 7 | │ | 22 |
+| **Q4** Heterogeneity | 1 | 0 | 1 | 0 | 3 | 13 | │ | 19 |
+| **Q5** Coupled dynamics | 2 | 0 | 2 | 0 | 2 | 5 | │ | 12 |
+| **Q6** Time | 0 | 0 | 0 | 0 | 4 | 4 | │ | 8 |
+| **Q7** Fixed agents | 1 | 0 | 1 | 1 | 2 | 1 | │ | 6 |
+| **Q8** Transition itself | 3 | 0 | 0 | 0 | 1 | 0 | │ | 4 |
+| *이론* 유한·잘 섞인 집단의 확률 이론 | 0 | 1 | 0 | 10 | 3 | 1 | │ | 17 |
+| *이론* 방법 | 0 | 1 | 0 | 0 | 1 | 0 | │ | 7 |
 
 - 표본에서 결론이 방법·지표인 논문(Method·concept) 10편은 열에서 뺐다. 표본 편수에는 들어 있다.
 - 행은 표본 155편에 "무엇을 바꿔 보며 묻나"를 하나씩 붙여 묶은 것이다. 한 논문은 주된 것 하나에만 센다.
